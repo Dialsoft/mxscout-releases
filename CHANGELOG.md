@@ -1,5 +1,10 @@
 # MxScout - Release Notes
 
+## MxScout 1.35.0  (December 3, 2026)
+- NEW: Admin Mode Setup has "Always open in Admin Mode on this PC". Ticked, MxScout starts in Admin Mode and doesn't go back to Viewer Mode by itself - for a PC only the administrator uses. The password stays set ("Switch to Viewer Mode" still works), and unticking it brings the normal Viewer Mode start back. Only the admin can tick it; it follows the lock (this Windows user, or all users of the PC).
+- The bottom bar's warnings ("Clock wrong", "Recording problem") and camera messages now count only the cameras on the location tab that is open. Another location's problems show when you open its tab (or in Camera Clocks / Recording Storage with "All location tabs").
+- The "Pending Adoption" button is now "New Cameras Found": it reads "New Cameras: none", or turns yellow with "2 New Cameras Found - Click to Add" when MxScout has found MOBOTIX cameras on the network that are not in MxScout yet.
+
 ## MxScout 1.34.1  (December 3, 2026)
 - Help text and examples use made-up addresses and site names only.
 
