@@ -1,12 +1,12 @@
 {
-  "version": "1.34.1",
+  "version": "1.35.0",
   "published": "2026-12-03",
-  "notes": "•  Help text and examples use made-up addresses and site names only.",
+  "notes": "•  NEW: Admin Mode Setup has \"Always open in Admin Mode on this PC\". Ticked, MxScout starts in Admin Mode and doesn't go back to Viewer Mode by itself - for a PC only the administrator uses. The password stays set (\"Switch to Viewer Mode\" still works), and unticking it brings the normal Viewer Mode start back. Only the admin can tick it; it follows the lock (this Windows user, or all users of the PC).\n•  The bottom bar's warnings (\"Clock wrong\", \"Recording problem\") and camera messages now count only the cameras on the location tab that is open. Another location's problems show when you open its tab (or in Camera Clocks / Recording Storage with \"All location tabs\").\n•  The \"Pending Adoption\" button is now \"New Cameras Found\": it reads \"New Cameras: none\", or turns yellow with \"2 New Cameras Found - Click to Add\" when MxScout has found MOBOTIX cameras on the network that are not in MxScout yet.",
   "exe": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout.exe",
-  "url": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout.exe?v=1.34.1",
-  "sha256": "97138699601a21b8c3bad59c5c381eabb952e4a68bac0d202199c2f134c7cc74",
-  "size": 40141221,
-  "setup_url": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout-Setup.exe?v=1.34.1",
-  "setup_sha256": "bab04772b2f0619dec645cf60d1c4ac75b5281d4a9828ab50b32b5629982726e",
-  "setup_size": 28988042
+  "url": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout.exe?v=1.35.0",
+  "sha256": "c8ab985383478aa9c1658eab7bd30f597f1c69f4171dc2c2f909657f40ca176f",
+  "size": 40148901,
+  "setup_url": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout-Setup.exe?v=1.35.0",
+  "setup_sha256": "c95bb92c7aef18ca40cfa7415f49b62c41071d06588c290fc8f5317782c25c81",
+  "setup_size": 28993278
 }
