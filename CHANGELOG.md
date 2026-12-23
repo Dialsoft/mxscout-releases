@@ -1,5 +1,9 @@
 # MxScout - Release Notes
 
+## MxScout 1.35.5  (December 23, 2026)
+- FIXED: in the Layouts list, opening a layout with + closed it again a second later, so its cameras weren't listed. The list is redrawn whenever cameras change, and it only remembered which FOLDERS were open. Layouts now remember it too, and the list keeps its scroll position.
+- Layouts now show their cameras by default. Close one with - and it stays closed.
+
 ## MxScout 1.35.4  (December 23, 2026)
 - FIXED: Identify still showed an old software version on some cameras (seen on an M16B at a remote site: MX-V5.4.6.7 instead of MX-V5.4.10.5). MxScout gave up on the camera's status page after 6 seconds, and newer cameras reached over the internet can take longer to build it - so the version was never read again. It now waits up to 20 seconds (Settings: "Wait for a camera's status page"), reads the page's own "Software" row, and every part of MxScout that reads that page (recording facts, storage check, software update) keeps the version current.
 - NEW: Diagnostics > Check Software Version (tile right-click menu): every place the camera tells its version, how long its status page took, what MxScout had stored - and the stored version brought up to date.
