@@ -1,5 +1,8 @@
 # MxScout - Release Notes
 
+## MxScout 1.35.6  (December 23, 2026)
+- FIXED: the Layouts list blinked every few seconds. It was redrawn whenever anything about a camera changed (online, clock, version), even when nothing it shows had changed. Now it is only redrawn when a layout, a folder, a camera's name or the filter changes, and Windows' flicker-free drawing is on for the times it is.
+
 ## MxScout 1.35.5  (December 23, 2026)
 - FIXED: in the Layouts list, opening a layout with + closed it again a second later, so its cameras weren't listed. The list is redrawn whenever cameras change, and it only remembered which FOLDERS were open. Layouts now remember it too, and the list keeps its scroll position.
 - Layouts now show their cameras by default. Close one with - and it stays closed.
