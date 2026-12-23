@@ -1,12 +1,12 @@
 {
-  "version": "1.35.2",
+  "version": "1.35.3",
   "published": "2026-12-23",
-  "notes": "•  NEW: the Identify box shows the camera's own clock, ticking every second, with how far it is from this PC (\"Camera clock: 3:15:07 PM  (same as this PC)\"). More than 2 minutes off shows in amber, and a day or more off shows the date too. Turning Identify on reads every camera's clock fresh; the Camera Clocks window and the background check keep it up to date.",
+  "notes": "•  The Identify box's camera clock line always shows the camera's date too (\"Camera clock: Wed 12/23/2026  3:15:07 PM  (same as this PC)\").\n•  NEW: a camera tile's frame blinks red when the camera's clock is a day or more off (a wrong DATE, like a camera stuck in the year 2000), in Viewer Mode too. Settings: \"Blink frame if camera clock is off by\" - in minutes; 2 = anything over 2 minutes, 0 = never.",
   "exe": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout.exe",
-  "url": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout.exe?v=1.35.2",
-  "sha256": "a74abb34541457d4ce9d1bc1a144415ecbaa8ebbd976ff0b2335ace38893973f",
-  "size": 40154533,
-  "setup_url": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout-Setup.exe?v=1.35.2",
-  "setup_sha256": "61ab5baf281df38850741c73ba12e4de1981625bc97a00c50fb58994fd5b205d",
-  "setup_size": 28991483
+  "url": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout.exe?v=1.35.3",
+  "sha256": "ba9db5b1645b98441a0abbe9dadf50a13779cd3e227958c00238f51908e78795",
+  "size": 40158117,
+  "setup_url": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout-Setup.exe?v=1.35.3",
+  "setup_sha256": "5f3bfb90ba65466dc77c44674777ae9920cc7c1745acbf0c808fe6bf02d76eb1",
+  "setup_size": 28988573
 }
