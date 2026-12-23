@@ -1,5 +1,8 @@
 # MxScout - Release Notes
 
+## MxScout 1.35.2  (December 23, 2026)
+- NEW: the Identify box shows the camera's own clock, ticking every second, with how far it is from this PC ("Camera clock: 3:15:07 PM  (same as this PC)"). More than 2 minutes off shows in amber, and a day or more off shows the date too. Turning Identify on reads every camera's clock fresh; the Camera Clocks window and the background check keep it up to date.
+
 ## MxScout 1.35.1  (December 23, 2026)
 - FIXED: after a camera software (firmware) update, Identify kept showing the OLD version. MxScout now stores the version every time it reads it from a camera - also when the update window was closed during the restart, when the camera was restarted from the tile menu, or when the camera was updated outside MxScout. Turning Identify on also re-reads the version from every camera on screen.
 - FIXED: the right-click menu on a camera tile didn't open (or closed at once) when clicking near the right edge of the screen. It now opens when the mouse button is released, like other Windows programs.
