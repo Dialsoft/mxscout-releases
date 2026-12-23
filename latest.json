@@ -1,12 +1,12 @@
 {
-  "version": "1.35.0",
-  "published": "2026-12-03",
-  "notes": "•  NEW: Admin Mode Setup has \"Always open in Admin Mode on this PC\". Ticked, MxScout starts in Admin Mode and doesn't go back to Viewer Mode by itself - for a PC only the administrator uses. The password stays set (\"Switch to Viewer Mode\" still works), and unticking it brings the normal Viewer Mode start back. Only the admin can tick it; it follows the lock (this Windows user, or all users of the PC).\n•  The bottom bar's warnings (\"Clock wrong\", \"Recording problem\") and camera messages now count only the cameras on the location tab that is open. Another location's problems show when you open its tab (or in Camera Clocks / Recording Storage with \"All location tabs\").\n•  The \"Pending Adoption\" button is now \"New Cameras Found\": it reads \"New Cameras: none\", or turns yellow with \"2 New Cameras Found - Click to Add\" when MxScout has found MOBOTIX cameras on the network that are not in MxScout yet.",
+  "version": "1.35.1",
+  "published": "2026-12-23",
+  "notes": "•  FIXED: after a camera software (firmware) update, Identify kept showing the OLD version. MxScout now stores the version every time it reads it from a camera - also when the update window was closed during the restart, when the camera was restarted from the tile menu, or when the camera was updated outside MxScout. Turning Identify on also re-reads the version from every camera on screen.\n•  FIXED: the right-click menu on a camera tile didn't open (or closed at once) when clicking near the right edge of the screen. It now opens when the mouse button is released, like other Windows programs.",
   "exe": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout.exe",
-  "url": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout.exe?v=1.35.0",
-  "sha256": "c8ab985383478aa9c1658eab7bd30f597f1c69f4171dc2c2f909657f40ca176f",
-  "size": 40148901,
-  "setup_url": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout-Setup.exe?v=1.35.0",
-  "setup_sha256": "c95bb92c7aef18ca40cfa7415f49b62c41071d06588c290fc8f5317782c25c81",
-  "setup_size": 28993278
+  "url": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout.exe?v=1.35.1",
+  "sha256": "83ce0d12114e03e162a9b360dc7992295f5dce43e1cf6a5eebfe610560961f5c",
+  "size": 40151461,
+  "setup_url": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout-Setup.exe?v=1.35.1",
+  "setup_sha256": "d1473bd61ed33ccada9762e0b23ba8f10639adb215a7f542a4947e8a4392fb67",
+  "setup_size": 28991010
 }
