@@ -1,5 +1,9 @@
 # MxScout - Release Notes
 
+## MxScout 1.35.3  (December 23, 2026)
+- The Identify box's camera clock line always shows the camera's date too ("Camera clock: Wed 12/23/2026  3:15:07 PM  (same as this PC)").
+- NEW: a camera tile's frame blinks red when the camera's clock is a day or more off (a wrong DATE, like a camera stuck in the year 2000), in Viewer Mode too. Settings: "Blink frame if camera clock is off by" - in minutes; 2 = anything over 2 minutes, 0 = never.
+
 ## MxScout 1.35.2  (December 23, 2026)
 - NEW: the Identify box shows the camera's own clock, ticking every second, with how far it is from this PC ("Camera clock: 3:15:07 PM  (same as this PC)"). More than 2 minutes off shows in amber, and a day or more off shows the date too. Turning Identify on reads every camera's clock fresh; the Camera Clocks window and the background check keep it up to date.
 
