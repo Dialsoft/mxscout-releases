@@ -1,12 +1,12 @@
 {
-  "version": "1.35.3",
+  "version": "1.35.4",
   "published": "2026-12-23",
-  "notes": "•  The Identify box's camera clock line always shows the camera's date too (\"Camera clock: Wed 12/23/2026  3:15:07 PM  (same as this PC)\").\n•  NEW: a camera tile's frame blinks red when the camera's clock is a day or more off (a wrong DATE, like a camera stuck in the year 2000), in Viewer Mode too. Settings: \"Blink frame if camera clock is off by\" - in minutes; 2 = anything over 2 minutes, 0 = never.",
+  "notes": "•  FIXED: Identify still showed an old software version on some cameras (seen on an M16B at a remote site: MX-V5.4.6.7 instead of MX-V5.4.10.5). MxScout gave up on the camera's status page after 6 seconds, and newer cameras reached over the internet can take longer to build it - so the version was never read again. It now waits up to 20 seconds (Settings: \"Wait for a camera's status page\"), reads the page's own \"Software\" row, and every part of MxScout that reads that page (recording facts, storage check, software update) keeps the version current.\n•  NEW: Diagnostics > Check Software Version (tile right-click menu): every place the camera tells its version, how long its status page took, what MxScout had stored - and the stored version brought up to date.",
   "exe": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout.exe",
-  "url": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout.exe?v=1.35.3",
-  "sha256": "ba9db5b1645b98441a0abbe9dadf50a13779cd3e227958c00238f51908e78795",
-  "size": 40158117,
-  "setup_url": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout-Setup.exe?v=1.35.3",
-  "setup_sha256": "5f3bfb90ba65466dc77c44674777ae9920cc7c1745acbf0c808fe6bf02d76eb1",
-  "setup_size": 28988573
+  "url": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout.exe?v=1.35.4",
+  "sha256": "3add1ecd61be6131ace911c92b68171d88b82b6b88072e4a30ead003dfe95e50",
+  "size": 40166821,
+  "setup_url": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout-Setup.exe?v=1.35.4",
+  "setup_sha256": "029af5e08b91c4a0ac833e922c6d691842b89444434beea60d2a5f4b2da9cebc",
+  "setup_size": 28981085
 }
