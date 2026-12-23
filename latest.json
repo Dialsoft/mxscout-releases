@@ -1,12 +1,12 @@
 {
-  "version": "1.35.5",
+  "version": "1.35.6",
   "published": "2026-12-23",
-  "notes": "•  FIXED: in the Layouts list, opening a layout with + closed it again a second later, so its cameras weren't listed. The list is redrawn whenever cameras change, and it only remembered which FOLDERS were open. Layouts now remember it too, and the list keeps its scroll position.\n•  Layouts now show their cameras by default. Close one with - and it stays closed.",
+  "notes": "•  FIXED: the Layouts list blinked every few seconds. It was redrawn whenever anything about a camera changed (online, clock, version), even when nothing it shows had changed. Now it is only redrawn when a layout, a folder, a camera's name or the filter changes, and Windows' flicker-free drawing is on for the times it is.",
   "exe": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout.exe",
-  "url": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout.exe?v=1.35.5",
-  "sha256": "3745658b22708a9d28f92d1ff67bce162f63e83fd6c96186ced482e8bc65cbb2",
-  "size": 40169381,
-  "setup_url": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout-Setup.exe?v=1.35.5",
-  "setup_sha256": "ee967ecba56664d8fabae0c0c54a2e60f77a554a1e9004eb379062c288dbc2ba",
-  "setup_size": 28988986
+  "url": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout.exe?v=1.35.6",
+  "sha256": "515d9624fc0fb0a59e21c07a14d84534a638c38c7a57e699f1b09563b341a184",
+  "size": 40171941,
+  "setup_url": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout-Setup.exe?v=1.35.6",
+  "setup_sha256": "90449741425cdf4168365cc1927f06869af71ce11e5b5b3ce455e1a4bf483ff8",
+  "setup_size": 29010895
 }
