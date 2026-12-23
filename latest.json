@@ -1,12 +1,12 @@
 {
-  "version": "1.35.1",
+  "version": "1.35.2",
   "published": "2026-12-23",
-  "notes": "•  FIXED: after a camera software (firmware) update, Identify kept showing the OLD version. MxScout now stores the version every time it reads it from a camera - also when the update window was closed during the restart, when the camera was restarted from the tile menu, or when the camera was updated outside MxScout. Turning Identify on also re-reads the version from every camera on screen.\n•  FIXED: the right-click menu on a camera tile didn't open (or closed at once) when clicking near the right edge of the screen. It now opens when the mouse button is released, like other Windows programs.",
+  "notes": "•  NEW: the Identify box shows the camera's own clock, ticking every second, with how far it is from this PC (\"Camera clock: 3:15:07 PM  (same as this PC)\"). More than 2 minutes off shows in amber, and a day or more off shows the date too. Turning Identify on reads every camera's clock fresh; the Camera Clocks window and the background check keep it up to date.",
   "exe": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout.exe",
-  "url": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout.exe?v=1.35.1",
-  "sha256": "83ce0d12114e03e162a9b360dc7992295f5dce43e1cf6a5eebfe610560961f5c",
-  "size": 40151461,
-  "setup_url": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout-Setup.exe?v=1.35.1",
-  "setup_sha256": "d1473bd61ed33ccada9762e0b23ba8f10639adb215a7f542a4947e8a4392fb67",
-  "setup_size": 28991010
+  "url": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout.exe?v=1.35.2",
+  "sha256": "a74abb34541457d4ce9d1bc1a144415ecbaa8ebbd976ff0b2335ace38893973f",
+  "size": 40154533,
+  "setup_url": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout-Setup.exe?v=1.35.2",
+  "setup_sha256": "61ab5baf281df38850741c73ba12e4de1981625bc97a00c50fb58994fd5b205d",
+  "setup_size": 28991483
 }
