@@ -1,12 +1,12 @@
 {
-  "version": "1.35.6",
+  "version": "1.35.7",
   "published": "2026-12-23",
-  "notes": "•  FIXED: the Layouts list blinked every few seconds. It was redrawn whenever anything about a camera changed (online, clock, version), even when nothing it shows had changed. Now it is only redrawn when a layout, a folder, a camera's name or the filter changes, and Windows' flicker-free drawing is on for the times it is.",
+  "notes": "•  NEW: in playback, drag the red line against the LEFT edge of the timeline to keep going back in time (right edge: forward, up to now). The further past the edge you hold the mouse, the faster it slides - so you can drag back hours without zooming out first. (Still there too: the mouse wheel or the - button to show more time, and right-drag or Shift+drag to slide the timeline.)",
   "exe": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout.exe",
-  "url": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout.exe?v=1.35.6",
-  "sha256": "515d9624fc0fb0a59e21c07a14d84534a638c38c7a57e699f1b09563b341a184",
-  "size": 40171941,
-  "setup_url": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout-Setup.exe?v=1.35.6",
-  "setup_sha256": "90449741425cdf4168365cc1927f06869af71ce11e5b5b3ce455e1a4bf483ff8",
-  "setup_size": 29010895
+  "url": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout.exe?v=1.35.7",
+  "sha256": "817f3f702880ecfb58c13e39b77e61d5ea4fd6c3b58dc3a973c404d1b66f2995",
+  "size": 40174501,
+  "setup_url": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout-Setup.exe?v=1.35.7",
+  "setup_sha256": "b25492b3a844f58374d97c05d52266949e94ea59f1b85888992f1cfe7094d743",
+  "setup_size": 29025343
 }
