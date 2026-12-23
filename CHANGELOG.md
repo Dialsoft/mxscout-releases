@@ -1,5 +1,9 @@
 # MxScout - Release Notes
 
+## MxScout 1.35.4  (December 23, 2026)
+- FIXED: Identify still showed an old software version on some cameras (seen on an M16B at a remote site: MX-V5.4.6.7 instead of MX-V5.4.10.5). MxScout gave up on the camera's status page after 6 seconds, and newer cameras reached over the internet can take longer to build it - so the version was never read again. It now waits up to 20 seconds (Settings: "Wait for a camera's status page"), reads the page's own "Software" row, and every part of MxScout that reads that page (recording facts, storage check, software update) keeps the version current.
+- NEW: Diagnostics > Check Software Version (tile right-click menu): every place the camera tells its version, how long its status page took, what MxScout had stored - and the stored version brought up to date.
+
 ## MxScout 1.35.3  (December 23, 2026)
 - The Identify box's camera clock line always shows the camera's date too ("Camera clock: Wed 12/23/2026  3:15:07 PM  (same as this PC)").
 - NEW: a camera tile's frame blinks red when the camera's clock is a day or more off (a wrong DATE, like a camera stuck in the year 2000), in Viewer Mode too. Settings: "Blink frame if camera clock is off by" - in minutes; 2 = anything over 2 minutes, 0 = never.
