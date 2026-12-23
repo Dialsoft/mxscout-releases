@@ -1,5 +1,8 @@
 # MxScout - Release Notes
 
+## MxScout 1.35.7  (December 23, 2026)
+- NEW: in playback, drag the red line against the LEFT edge of the timeline to keep going back in time (right edge: forward, up to now). The further past the edge you hold the mouse, the faster it slides - so you can drag back hours without zooming out first. (Still there too: the mouse wheel or the - button to show more time, and right-drag or Shift+drag to slide the timeline.)
+
 ## MxScout 1.35.6  (December 23, 2026)
 - FIXED: the Layouts list blinked every few seconds. It was redrawn whenever anything about a camera changed (online, clock, version), even when nothing it shows had changed. Now it is only redrawn when a layout, a folder, a camera's name or the filter changes, and Windows' flicker-free drawing is on for the times it is.
 
