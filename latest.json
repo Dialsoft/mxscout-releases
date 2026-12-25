@@ -1,12 +1,12 @@
 {
-  "version": "1.35.7",
-  "published": "2026-12-23",
-  "notes": "•  NEW: in playback, drag the red line against the LEFT edge of the timeline to keep going back in time (right edge: forward, up to now). The further past the edge you hold the mouse, the faster it slides - so you can drag back hours without zooming out first. (Still there too: the mouse wheel or the - button to show more time, and right-drag or Shift+drag to slide the timeline.)",
+  "version": "1.35.8",
+  "published": "2026-12-25",
+  "notes": "•  NEW INSTALLER: MxScout-Setup.exe is now built with DIALKIT, the installer all Dialsoft products share - the animated Dialsoft logo, a folder page that checks as you type (MxScout open? enough room?), progress, a finish page with the next steps and the release notes, and a matching uninstaller that says what goes and what stays.\n•  MxScout is now always installed for all users, in C:\\Program Files\\MxScout, with its shortcuts in Start menu > Dialsoft. An earlier just-for-me copy is removed when you install (its settings stay). Updating over an earlier install keeps the same folder and the same entry in Settings > Apps, and MxScout's own updates work as before. Every user's cameras, layouts and settings stay where they are.",
   "exe": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout.exe",
-  "url": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout.exe?v=1.35.7",
-  "sha256": "817f3f702880ecfb58c13e39b77e61d5ea4fd6c3b58dc3a973c404d1b66f2995",
-  "size": 40174501,
-  "setup_url": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout-Setup.exe?v=1.35.7",
-  "setup_sha256": "b25492b3a844f58374d97c05d52266949e94ea59f1b85888992f1cfe7094d743",
-  "setup_size": 29025343
+  "url": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout.exe?v=1.35.8",
+  "sha256": "64971b00623223fa16df451b86cdf48a0dbd636850c949363422aa2ac708d500",
+  "size": 40177573,
+  "setup_url": "https://raw.githubusercontent.com/Dialsoft/mxscout-releases/main/MxScout-Setup.exe?v=1.35.8",
+  "setup_sha256": "cc13c465ad00a46a1d21fc4ab88fec9870530b8cf776a2570a0921f57918330e",
+  "setup_size": 29140257
 }
