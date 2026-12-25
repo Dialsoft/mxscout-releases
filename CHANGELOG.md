@@ -1,5 +1,9 @@
 # MxScout - Release Notes
 
+## MxScout 1.35.8  (December 25, 2026)
+- NEW INSTALLER: MxScout-Setup.exe is now built with DIALKIT, the installer all Dialsoft products share - the animated Dialsoft logo, a folder page that checks as you type (MxScout open? enough room?), progress, a finish page with the next steps and the release notes, and a matching uninstaller that says what goes and what stays.
+- MxScout is now always installed for all users, in C:\Program Files\MxScout, with its shortcuts in Start menu > Dialsoft. An earlier just-for-me copy is removed when you install (its settings stay). Updating over an earlier install keeps the same folder and the same entry in Settings > Apps, and MxScout's own updates work as before. Every user's cameras, layouts and settings stay where they are.
+
 ## MxScout 1.35.7  (December 23, 2026)
 - NEW: in playback, drag the red line against the LEFT edge of the timeline to keep going back in time (right edge: forward, up to now). The further past the edge you hold the mouse, the faster it slides - so you can drag back hours without zooming out first. (Still there too: the mouse wheel or the - button to show more time, and right-drag or Shift+drag to slide the timeline.)
 
